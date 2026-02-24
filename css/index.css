@@ -1,0 +1,32 @@
+section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rlh;
+  div {
+    aspect-ratio: 2/1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    a {
+      height: 100%;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      /*|Styling|*/
+      color: #fff;
+      font-weight: bold;
+      text-decoration: none;
+      background-color: #777;
+      border-radius: 1rlh;
+    }
+    a:hover {
+      cursor: pointer;
+      background-color: #f00;
+    }
+    a:active {
+      background-color: #c00;
+    }
+  }
+}
